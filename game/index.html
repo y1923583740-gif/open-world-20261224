@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Ember Vale — The Lantern Road</title>
+<style>
+html,body{margin:0;height:100%;background:#101820;overflow:hidden;font-family:Georgia,'Times New Roman',serif}
+#wrap{position:fixed;inset:0}canvas{display:block;width:100%;height:100%}
+#touch{position:fixed;inset:auto 0 0 0;display:none;justify-content:space-between;padding:18px;pointer-events:none}
+#touch button{pointer-events:auto;width:64px;height:64px;border-radius:50%;border:2px solid #ffe9b0;background:rgba(20,28,36,.55);color:#ffe9b0;font-size:22px}
+#touch .cluster{display:flex;gap:10px;align-items:flex-end}
+@media(pointer:coarse){#touch{display:flex}}
+</style></head><body>
+<div id="wrap"><canvas id="cv" width="1280" height="720"></canvas></div>
+<div id="touch">
+ <div class="cluster"><button data-k="left">◀</button><button data-k="up">▲</button><button data-k="down">▼</button><button data-k="right">▶</button></div>
+ <div class="cluster"><button data-k="interact">E</button><button data-k="attack">⚔</button><button data-k="map">🗺</button></div>
+</div>
+<script src="src/world.js"></script>
+<script src="src/game.js"></script>
+</body></html>
